@@ -166,7 +166,7 @@
 <div class="badge badge-alt">24/7 Emergency Line Open</div>
 <h1>Emergency Plumber in Del Ray, Alexandria, VA</h1>
 <p>Plumbing repair for Del Ray's early-1900s bungalows along Mount Vernon Avenue, from galvanized pipe replacement to same-day fixture repair for this walkable, historic Alexandria neighborhood.</p>
-<div class="chips"><span class="chip">Same-day service</span><span class="chip">ZIP 22301</span><span class="chip">Bungalow-era plumbing</span><span class="chip">Upfront pricing</span></div>
+<div class="chips"><span class="chip">Same-day service</span><span class="chip">ZIP 22301</span><span class="chip">Bungalow-era plumbing</span></div>
 <div class="zips" style="margin-top:12px"><span class="zip">22301</span><span class="zip">22305</span></div>
 </div>
 <div class="herocall"><div class="lbl">Del Ray dispatch</div><div class="num">(703) 912-0567</div><a class="btn" href="tel:+17039120567">Call Now</a></div>
@@ -213,7 +213,7 @@
 <h3>Del Ray Dispatch</h3>
 <p>A technician can be at your Del Ray address today.</p>
 <a class="btn" href="tel:+17039120567">☎ (703) 912-0567</a>
-<ul><li>24/7 emergency line</li><li>Same-day service</li><li>Bungalow-era plumbing experience</li><li>Upfront flat pricing</li><li>ZIP 22301 &amp; 22305 covered</li></ul>
+<ul><li>24/7 emergency line</li><li>Same-day service</li><li>Bungalow-era plumbing experience</li><li>ZIP 22301 &amp; 22305 covered</li></ul>
 <div class="mini"><b>Local note:</b> Galvanized pipe corrosion and slow drains in early-1900s bungalows are the most common calls here.</div>
 </aside>
 </div></section>
@@ -262,18 +262,18 @@
 </div>
 <script>
 function toggleMobileMenu(open){
-  var m = document.getElementById('mobile-menu');
-  var btn = document.querySelector('.hamburger');
-  if(open){ m.classList.add('open'); document.documentElement.style.overflow='hidden'; btn.setAttribute('aria-expanded','true'); }
-  else { m.classList.remove('open'); document.documentElement.style.overflow=''; btn.setAttribute('aria-expanded','false'); }
+ var m = document.getElementById('mobile-menu');
+ var btn = document.querySelector('.hamburger');
+ if(open){ m.classList.add('open'); document.documentElement.style.overflow='hidden'; btn.setAttribute('aria-expanded','true'); }
+ else { m.classList.remove('open'); document.documentElement.style.overflow=''; btn.setAttribute('aria-expanded','false'); }
 }
 document.querySelectorAll('.faqq').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    var ans = btn.nextElementSibling;
-    var open = ans.style.maxHeight && ans.style.maxHeight !== '0px';
-    document.querySelectorAll('.faqa').forEach(function(a){ a.style.maxHeight = '0px'; });
-    if(!open){ ans.style.maxHeight = ans.scrollHeight + 20 + 'px'; }
-  });
+ btn.addEventListener('click', function(){
+ var ans = btn.nextElementSibling;
+ var open = ans.style.maxHeight && ans.style.maxHeight !== '0px';
+ document.querySelectorAll('.faqa').forEach(function(a){ a.style.maxHeight = '0px'; });
+ if(!open){ ans.style.maxHeight = ans.scrollHeight + 20 + 'px'; }
+ });
 });
 </script>
 </body>

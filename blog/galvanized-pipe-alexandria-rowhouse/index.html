@@ -189,7 +189,7 @@
 <h2>Repair Versus Full Repipe</h2>
 <p>A single galvanized leak does not automatically mean the whole house needs to be repiped. If the leak is isolated and the rest of the system is not showing symptoms, a targeted repair is often the right call. But once leaks start recurring across different rooms or sections within a relatively short period, that pattern usually means the whole system is reaching the end of its functional life at roughly the same time, since it was all installed in the same era. At that point, a full repipe tends to be more cost-effective than continuing to chase individual leaks as they appear.</p>
 <h2>What a Repipe Actually Costs</h2>
-<p>For homeowners who reach the point of needing a full repipe, cost is usually the first question.  </p>
+<p>For homeowners who reach the point of needing a full repipe, cost is usually the first question. </p>
 <h2>Common Questions About Older Alexandria Plumbing</h2>
 <p><strong>Is galvanized pipe actually dangerous?</strong> Not in the way lead pipe can be. The primary risk is mechanical failure, corrosion leading to reduced flow or a sudden leak, not a health hazard from the material itself. That said, severely corroded pipe can sometimes contribute to water quality issues like discoloration.</p>
 <p><strong>Can I repipe just part of my house?</strong> Yes, and this is common. A kitchen or bathroom renovation often includes repiping just that section, leaving the rest of the original galvanized system in place until it needs attention.</p>
@@ -242,18 +242,18 @@
 </div>
 <script>
 function toggleMobileMenu(open){
-  var m = document.getElementById('mobile-menu');
-  var btn = document.querySelector('.hamburger');
-  if(open){ m.classList.add('open'); document.documentElement.style.overflow='hidden'; btn.setAttribute('aria-expanded','true'); }
-  else { m.classList.remove('open'); document.documentElement.style.overflow=''; btn.setAttribute('aria-expanded','false'); }
+ var m = document.getElementById('mobile-menu');
+ var btn = document.querySelector('.hamburger');
+ if(open){ m.classList.add('open'); document.documentElement.style.overflow='hidden'; btn.setAttribute('aria-expanded','true'); }
+ else { m.classList.remove('open'); document.documentElement.style.overflow=''; btn.setAttribute('aria-expanded','false'); }
 }
 document.querySelectorAll('.faqq').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    var ans = btn.nextElementSibling;
-    var open = ans.style.maxHeight && ans.style.maxHeight !== '0px';
-    document.querySelectorAll('.faqa').forEach(function(a){ a.style.maxHeight = '0px'; });
-    if(!open){ ans.style.maxHeight = ans.scrollHeight + 20 + 'px'; }
-  });
+ btn.addEventListener('click', function(){
+ var ans = btn.nextElementSibling;
+ var open = ans.style.maxHeight && ans.style.maxHeight !== '0px';
+ document.querySelectorAll('.faqa').forEach(function(a){ a.style.maxHeight = '0px'; });
+ if(!open){ ans.style.maxHeight = ans.scrollHeight + 20 + 'px'; }
+ });
 });
 </script>
 </body>
